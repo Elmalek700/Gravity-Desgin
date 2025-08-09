@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    font-family: 'Tajawal', sans-serif;
+    background-color: #0d0d0d;
+    color: white;
+    text-align: center;
+}
+
+/* ========== تأثيرات ========== */
+.fade-in {
+    animation: fadeIn 1.5s ease-in-out;
+}
+.fade-up {
+    animation: fadeUp 1.5s ease-in-out;
+}
+.slide-down {
+    animation: slideDown 1.5s ease;
+}
+.slide-up {
+    animation: slideUp 1.5s ease;
+}
+.zoom-in {
+    animation: zoomIn 1.5s ease;
+}
+.rotate-in {
+    animation: rotateIn 1.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slideDown {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+@keyframes slideUp {
+    from { transform: translateY(50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+@keyframes zoomIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+@keyframes rotateIn {
+    from { transform: rotate(-180deg); opacity: 0; }
+    to { transform: rotate(0); opacity: 1; }
+}
+
+/* ========== باقي التنسيقات ========== */
+header {
+    padding: 20px;
+}
+
+.server-logo {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #ffcc00;
+}
+
+h1 {
+    font-size: 3rem;
+    margin: 10px 0;
+    color: #ffcc00;
+}
+
+.tagline {
+    font-size: 1.4rem;
+    color: #cccccc;
+}
+
+.owner {
+    margin: 30px 0;
+}
+
+.owner-img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #ffcc00;
+}
+
+.owner-text {
+    margin-top: 8px;
+    font-size: 1.2rem;
+    color: #bbbbbb;
+}
+
+.description {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+.description ul {
+    list-style: none;
+    padding: 0;
+}
+
+.description li {
+    background: #1a1a1a;
+    margin: 8px 0;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+}
+
+footer {
+    background: #111;
+    padding: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
